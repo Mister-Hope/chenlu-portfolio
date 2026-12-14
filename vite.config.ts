@@ -10,7 +10,6 @@ import { defineConfig } from "vite";
 import { CONFIG_FILES, getConfigDependencies, loadConfig } from "./lib/configLoader.js";
 import { ssgPlugin } from "./lib/ssgPlugin.js";
 
-// oxlint-disable-next-line unicorn/prefer-import-meta-properties -- `import.meta.dirname` resolves to Vite's temp bundle dir (`node_modules/.vite-temp`), not the project root. `import.meta.url` is rewritten by Vite to the original config file URL, so this is the only reliable way to get the root.
 const rootDir = fileURLToPath(new URL(".", import.meta.url));
 
 const injectCustomCssImportPlugin = ({
