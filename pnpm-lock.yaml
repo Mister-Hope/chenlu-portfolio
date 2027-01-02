@@ -197,7 +197,7 @@ importers:
     devDependencies:
       '@mdit/helper':
         specifier: 1.2.1
-        version: 1.2.1(markdown-it@15.2.1)
+        version: 1.2.1(markdown-it@15.3.0)
       '@mr-hope/tsconfig':
         specifier: 0.0.4
         version: 0.0.4(typescript@7.1.2)
@@ -221,7 +221,7 @@ importers:
         version: 5.6.2
       markdown-it:
         specifier: ^15.2.1
-        version: 15.2.1
+        version: 15.3.0
       nano-staged:
         specifier: ^1.0.2
         version: 1.0.2
@@ -964,8 +964,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  glob@15.0.20:
-    resolution: {integrity: sha512-zbhDoU5polLwHCs+HMtGxj9JmcOtIu/hZu1nJ2l5HPpG/63m5/RN+hxbbrkQ482YYTgcOLiU0XL8tTuHACVrzQ==}
+  glob@15.0.21:
+    resolution: {integrity: sha512-UMX6Kc86y1UWPutrMn4XqfqDsCQMwvZN58FhO9SKYQ4F4Ygj/u6E66XkbGSc2Fgkk8ePiGGqcxHSUhA8GBJceQ==}
     engines: {node: 20 || >=22}
 
   graceful-fs@4.2.12:
@@ -1053,21 +1053,21 @@ packages:
     resolution: {integrity: sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA==}
     engines: {node: '>= 12.0.0'}
 
-  linkify-it@6.1.2:
-    resolution: {integrity: sha512-cSnsAHdN6l53Dnq8OWZhivjOtShE/c39QDt891RYmA8KLN9Wt8szHE63V8Z7b2tTADnFnp5/i/Y07DHRzEUnTQ==}
+  linkify-it@6.1.3:
+    resolution: {integrity: sha512-yHcxDqYLKH1zUtGzqWti7aIGCwT5urnngD8wAiVsy8MV/xNobpxs9hHORUta9rG8+H9XZzszA8hs9rOlGNGeCA==}
 
-  magic-string@1.5.3:
-    resolution: {integrity: sha512-0sEF9Kk18C0lziFk/Dkn8b3q4pCSNp19gNJeWY1FfjMFAjIgq/PgGCq9qzwoTRSVNRkR+lNG0lM7wnsncgmB1w==}
+  magic-string@1.5.4:
+    resolution: {integrity: sha512-h3hh94s2g376Fvz58EmyQopu6y+lwzlFt16iMSfhm8WY9NMCxbBszS/n6vrFU8HwZZOc+INayL+kqTi6wcOtPw==}
 
-  markdown-it@15.2.1:
-    resolution: {integrity: sha512-PCYTS+RkUhupN3irJZ6xM2abuE0cBdG+Ppyxf+UTOd6t5m4zCS+iBcy2tkOSPmSxcpYRR7VvdIKP1HIf23GbrQ==}
+  markdown-it@15.3.0:
+    resolution: {integrity: sha512-phuQb7yf3trNLSuYOVjh21ELavvwouTD9jFqxvgY4VzYdWbcv0v2icOe4ewmcmTvl4phVxDFJorfIZBa7mMjlQ==}
     hasBin: true
 
   mdurl@2.1.0:
     resolution: {integrity: sha512-1+HBaOx0zi/dQWht8rNv9MYf9qqpqL/kxI0hXImU6Y547zM6Sni8BQibt7ifgMcYtQg41ao3Ivd6cnSM86inpg==}
 
-  minimatch@11.0.31:
-    resolution: {integrity: sha512-0VVQGntbs5RFfnaw6ANgBB/l2Vxwxah4TK+yhXnTkpSpnQiBksd+msHqiZj3qhn3iTwZpFWTXZPfnOQCMTtcfA==}
+  minimatch@11.0.33:
+    resolution: {integrity: sha512-c3tJtUdqWVMukGJK5Zuw5Ch4dWm3iUYV6+dnHEiAoXedMbXpXBJiP21ZOiUOlYQmsgvORlVZih5gVlDqGQ0ddw==}
     engines: {node: 20 || >=22}
 
   nano-staged@1.0.2:
@@ -1291,9 +1291,9 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.3
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@mdit/helper@1.2.1(markdown-it@15.2.1)':
+  '@mdit/helper@1.2.1(markdown-it@15.3.0)':
     optionalDependencies:
-      markdown-it: 15.2.1
+      markdown-it: 15.3.0
 
   '@mr-hope/tsconfig@0.0.4(typescript@7.1.2)':
     dependencies:
@@ -1491,7 +1491,7 @@ snapshots:
       enhanced-resolve: 5.27.3
       jiti: 2.7.0
       lightningcss: 1.33.0
-      magic-string: 1.5.3
+      magic-string: 1.5.4
       source-map-js: 1.3.0
       tailwindcss: 4.3.5
 
@@ -1659,9 +1659,9 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  glob@15.0.20:
+  glob@15.0.21:
     dependencies:
-      minimatch: 11.0.31
+      minimatch: 11.0.33
       path-scurry: 4.1.8
 
   graceful-fs@4.2.12: {}
@@ -1721,26 +1721,26 @@ snapshots:
       lightningcss-win32-arm64-msvc: 1.33.0
       lightningcss-win32-x64-msvc: 1.33.0
 
-  linkify-it@6.1.2:
+  linkify-it@6.1.3:
     dependencies:
       uc.micro: 3.0.0
 
-  magic-string@1.5.3:
+  magic-string@1.5.4:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  markdown-it@15.2.1:
+  markdown-it@15.3.0:
     dependencies:
       argparse: 3.0.5
       entities: 8.1.0
-      linkify-it: 6.1.2
+      linkify-it: 6.1.3
       mdurl: 2.1.0
       punycode.js: 2.3.1
       uc.micro: 3.0.0
 
   mdurl@2.1.0: {}
 
-  minimatch@11.0.31:
+  minimatch@11.0.33:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.15
       brace-expansion: 5.1.6
@@ -1839,7 +1839,7 @@ snapshots:
 
   rimraf@6.1.7:
     dependencies:
-      glob: 15.0.20
+      glob: 15.0.21
       package-json-from-dist: 1.0.1
 
   rolldown@1.6.0:
